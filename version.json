@@ -1,13 +1,18 @@
 {
-  "version": "1.3",
+  "version": "1.2",
   "nombre": "God of War Collection - Zona-Pirata",
-  "actualizacion": "https://github.com/Jkmario19/GOW-ZonaPirata-Updates/releases/download/v1.3/Zona-Pirata-1.3.zpupdate",
-  "rutas": {
-    "1.2": "1.3"
-  },
+  "rutas": {},
   "cambios": [
-    "Primera actualización automática de prueba",
-    "Sistema de actualizaciones firmadas"
+    "Version oficial 1.2"
   ],
-  "obligatoria": false
+  "obligatoria": false,
+  "estable": {
+    "version": "1.2",
+    "nombre": "God of War Collection - Zona-Pirata",
+    "rutas": {},
+    "cambios": [
+      "Version oficial 1.2"
+    ],
+    "obligatoria": false
+  }
 }
