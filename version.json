@@ -1,0 +1,11 @@
+{
+  "version": "1.2",
+  "nombre": "God of War Collection - Zona-Pirata",
+  "actualizacion": "",
+  "cambios": [
+    "Version inicial de Zona-Pirata",
+    "Launcher personalizado",
+    "Mejoras graficas y de rendimiento"
+  ],
+  "obligatoria": false
+}
