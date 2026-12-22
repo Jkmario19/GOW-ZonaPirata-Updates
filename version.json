@@ -6,22 +6,21 @@
               },
     "obligatoria":  false,
     "estable":  {
-                    "version":  "1.4",
+                    "version":  "1.5",
                     "nombre":  "God of War Collection - Zona-Pirata",
-                    "actualizacion":  "https://github.com/Jkmario19/GOW-ZonaPirata-Updates/releases/download/v1.4-estable/Zona-Pirata-1.4.zpupdate",
+                    "actualizacion":  "https://github.com/Jkmario19/GOW-ZonaPirata-Updates/releases/download/v1.5-estable/Zona-Pirata-1.5.zpupdate",
                     "rutas":  {
+                                  "1.4":  "1.5",
                                   "1.2":  "1.4"
                               },
                     "cambios":  [
-                                    "Nuevas Funciones agregadas:",
-                                    "Pausa pulsando ESC.",
-                                    "Nuevo contador de FPS hasta 140 FPS e ilimitado.",
-                                    "Trucos desde F9.",
-                                    "Parches de God of War:",
-                                    "Cinematicas arregladas de God of war 1",
-                                    "Parches de God of War 2:",
-                                    "El juego se bloquea siempre en la isla de las Hermanas del Destino, en God of War II.",
-                                    "Cierres inesperados en la Caverna de Hielo y otras ubicaciones en God of War II ."
+                                    "F1 permite cambiar el traje por capítulo al volver a cargar la partida.",
+                                    "Nuevo tema de Zona-Pirata, fondos externos y panel de trajes renovado.",
+                                    "Aviso inferior de nueva versión. La instalación sigue siendo manual.",
+                                    "F9 con indicadores de estado en verde y rojo. Esc abre el menú de pausa.",
+                                    "Trofeos de Zona-Pirata, ultrawide y contador de FPS con F4.",
+                                    "Ajustes por capítulo de HUD, cursor, sonido y tamaño de FPS.",
+                                    "Motor base de SuperMedo 0.1.15 adaptado a la edición en español."
                                 ],
                     "obligatoria":  false
                 }
