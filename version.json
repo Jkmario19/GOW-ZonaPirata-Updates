@@ -6,25 +6,19 @@
               },
     "obligatoria":  false,
     "estable":  {
-                    "version":  "1.6",
+                    "version":  "1.7",
                     "nombre":  "God of War Collection - Zona-Pirata",
-                    "actualizacion":  "https://github.com/Jkmario19/GOW-ZonaPirata-Updates/releases/download/v1.6-estable/Zona-Pirata-1.6.zpupdate",
+                    "actualizacion":  "https://github.com/Jkmario19/GOW-ZonaPirata-Updates/releases/download/v1.7-estable/Zona-Pirata-1.7.zpupdate",
                     "rutas":  {
+                                  "1.6":  "1.7",
                                   "1.4":  "1.5",
                                   "1.5":  "1.6",
                                   "1.2":  "1.4"
                               },
                     "cambios":  [
-                                    "R8 · Seguimiento de Kratos en Rodas y control de picos durante Ira de Cronos. Modo foto solo con F5.",
-                                    "R6 · Prueba de daño y cámara en el primer combate de Rodas.",
-                                    "R5 · God of War II. Trajes del launcher y F1 al recuperar puntos de control.",
-                                    "God of War I. Recuperación del bloqueo de la caja de Pandora al cargar una partida compatible del punto 35.",
-                                    "La recuperación se aplica en memoria con el traje original de Kratos. Guarda en otra ranura tras superar la zona.",
-                                    "God of War II. Prueba de estabilidad al crear y confirmar guardados.",
-                                    "Límite temporal de 60 FPS durante cámaras de escena en God of War II.",
-                                    "Registro de diagnóstico de guardado y cámara.",
-                                    "Correcciones de SuperMedo 0.1.16. Ajuste del balanceo en anillas con R1 en God of War II.",
-                                    "Tratamiento de nombres largos de efectos en ambos juegos."
+                                    "God of War I. Corregido el intento de leer bonus20.m2v cuando falta el vídeo de créditos después del trono.",
+                                    "God of War I y II. Si un vídeo no se abre o está vacío, el reproductor omite esa entrada y permite continuar.",
+                                    "Registro del nombre del vídeo omitido para facilitar el diagnóstico."
                                 ],
                     "obligatoria":  false
                 }
